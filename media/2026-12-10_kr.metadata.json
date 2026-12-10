@@ -1,0 +1,39 @@
+{
+ "slot": "kr_short",
+ "date": "2026-12-10",
+ "line": "kr",
+ "format": "market",
+ "version": "v1",
+ "title": "코스피 아침 3% 상승은 왜 오후에 줄었을까? #shorts",
+ "title_len": 25,
+ "description": "12월 10일 코스피는 5,424.23(+3.10%)으로 출발했지만 5,351.09(+1.71%)로 마감했습니다. 삼성전자 186,900원(+2.47%), SK하이닉스 1,268,000원(+3.17%). 출발은 간밤 미국 반도체주 반등 덕분이었습니다.\n\n■ 누가 팔았나: 외국인은 장 초반 순매수에서 장중 순매도로 돌아섰습니다(이투데이 집계 외국인 -4,605억·기관 +2,079억·개인 -6,914억 원, 잠정).\n■ 겹친 요인: 선물·옵션 동시만기일 변동성(이투데이·뉴데일리), 미국 11월 소비자물가(CPI) 발표를 앞둔 경계 심리(뉴스핌·뉴데일리). 대신증권 이경민 연구원은 \"추세적 심리 회복을 단정하기는 이르다\"며 외국인 순매수 전환 확인이 필요하다고 봤습니다(분석).\n■ 반대 시각: 삼성전자·SK하이닉스는 상승을 지켰고 기관은 순매수했습니다. 미 연준의 0.25%p 인상(4.00~4.25%)을 하루 만에 소화했다는 해석도 나옵니다.\n■ 다음 확인 지점: 미국 11월 소비자물가, 외국인 순매수 전환 여부.\n\n※ 한국거래소 12/10(목) 종가 기준(언론 보도 교차 확인). 투자자별 수급은 잠정 집계로 기사마다 다릅니다(외국인 -2,711억~-4,605억 원). 거래소 원자료는 직접 확인하지 못했습니다.\n※ 차트 색: 빨강=상승, 파랑=하락(한국식 표기)\n※ 이 영상은 투자 권유가 아닌 정보 제공 목적입니다. 투자 판단과 책임은 본인에게 있습니다.\n※ 내레이션은 AI 음성(ElevenLabs)으로 제작했습니다. 원고 작성에는 AI(Claude, 앤트로픽 개발)를 활용했습니다.\n※ 사진: Shea Rouda, Andrzej Kryszpiniuk, Aron Visuals, Linus Mimietz, Matthew Jackson, Denis Bayer, Kristīne Zāle / Unsplash\n\n출처\n- 뉴스핌 마감(15:46): https://newspim.com/news/view/20261210001022\n- 이투데이 마감(15:42): https://www.etoday.co.kr/news/view/2659478\n- 뉴데일리 마감(15:49): https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050274.html\n- 블록미디어 마감(15:44): https://www.blockmedia.co.kr/archives/1177413\n- 서울경제 영문(장중): https://en.sedaily.com/market/2026/12/10/chip-stocks-rally-despite-fed-hike-samsung-sk-hynix-up-3-5\n- Korea Times(장중): https://www.koreatimes.co.kr/economy/20261210/seoul-stocks-open-sharply-higher-after-feds-rate-hike\n\n#반도체 #코스피 #삼성전자 #SK하이닉스 #외국인 #칩브리핑 #shorts",
+ "tags": [
+  "반도체",
+  "코스피",
+  "삼성전자",
+  "SK하이닉스",
+  "외국인",
+  "옵션만기",
+  "소비자물가",
+  "칩브리핑",
+  "shorts"
+ ],
+ "language": "ko",
+ "category": "News & Politics",
+ "made_for_kids": false,
+ "altered_or_synthetic_content": "AI 음성 내레이션(ElevenLabs) — Studio 공개 항목 '예'",
+ "visibility_plan": "preflight 통과·62초 이하·사실 확인 완료 → 17:30 전 업로드 시 당일 17:30 KST 예약 공개, 이후면 즉시 공개(2026-12-08 사용자 결정)",
+ "playlist": null,
+ "i18n": "metadata.i18n.json",
+ "hashtags": [
+  "#반도체",
+  "#코스피",
+  "#삼성전자",
+  "#SK하이닉스",
+  "#외국인",
+  "#옵션만기",
+  "#소비자물가",
+  "#칩브리핑",
+  "#shorts"
+ ]
+}
