@@ -1,0 +1,35 @@
+{
+ "slot": "us_short",
+ "date": "2026-12-12",
+ "line": "us",
+ "format": "explainer",
+ "version": "v1",
+ "title": "급락 다음 날 반도체 반등, '기술적 반등'일까? #shorts",
+ "description": "현지 12월 11일(금), 전날 크게 떨어졌던 미국 반도체주가 하루 만에 되올랐습니다. 목요일 나스닥은 -3.03%(S&P500 -2.91%, 다우 -3.13%)였고, 금요일 나스닥은 약 1% 올라 마감했습니다(마감 보도 +1.07%). 이 반등, 믿어도 될까요?\n\n■ '기술적 반등'이란(개념 설명): 급락 바로 뒤에 나오는 되오름을 흔히 이렇게 부릅니다. 악재가 풀려서가 아니라, 짧은 기간에 너무 많이 떨어진 뒤 팔 사람은 줄고(매도 소진) 싸졌다고 보는 매수(저가 매수)가 들어오며 생기는 반등입니다.\n■ 이번에 거든 것: 미 하원의 이란전 관여 제한 표결과 이스라엘 총리 교체 보도로 중동 긴장이 누그러지며 국제 유가가 5% 넘게 떨어졌습니다(브렌트 마감 약 -6%).\n■ 반도체 움직임(장중, 종가 아님): 필라델피아 반도체지수 장중 +3.5~4.5%, 브로드컴 장중 +6~9%, 마이크론 장중 +6~7%(보도 시각별 차이). 종가는 영상 제작 시각에 확인하지 못했습니다.\n■ 시장의 해석(분석): B. Riley Wealth의 아트 호건은 두 달 넘게 이어진 반도체 매도가 지나쳤다고 평가했습니다. Panmure Liberum의 마크 테일러는 이번 회복을 '매도 피로와 기술적 반등'에 가깝다고 봤습니다(TheStreet, 단일 출처).\n■ 반대 시각: 하락의 원인이던 AI 데이터센터 자금 걱정(데이터센터 업체 Nscale 공사 중단 보도)과 연준의 추가 금리 인상 전망(12/9 0.25%p 인상, 기준금리 4.00~4.25%)은 그대로라는 지적이 있습니다.\n■ 확인 기준: 반등이 며칠 이어지는지, 하락 원인이 실제로 풀리는지가 추세가 바뀌었는지를 가르는 기준이 됩니다.\n\n※ 차트 색: 빨강=상승, 파랑=하락(한국식 표기)\n※ 이 영상은 투자 권유가 아닌 정보 제공 목적입니다. 투자 판단과 책임은 본인에게 있습니다.\n※ 내레이션은 AI 음성(ElevenLabs)으로 제작했습니다. 원고 작성에는 AI(Claude, 앤트로픽 개발)를 활용했습니다.\n※ 사진: Ili ., Olivie Zemanova, Elena Mozhvilo, Nils Huenerfuerst, Adrian Balcan, Egor Yakushkin, Y, Łukasz Łada / Unsplash\n\n출처\n- Wall St bounces back as oil price slump powers AI recovery (Reuters via The Korea Times, 2026-12-12): https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery\n- Wall St bounces back with pause in AI selling, decline in oil (Reuters via MarketScreener, 2026-12-11): https://www.marketscreener.com/news/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery-ce7850d9d98cf726\n- Nasdaq and S&P 500 end higher as tech selling pauses and oil prices decline (IUX24, 2026-12-11): https://www.iux24.com/news/nasdaq-and-s-p-500-end-higher-as-tech-selling-pauses-and-oil-prices-decline-20261211/\n- Stock Market Today, December 11: Wall Street Rebounds After the Year's Broadest Selloff (Eurasia Business News, 2026-12-11): https://eurasiabusinessnews.com/2026/12/11/stock-market-today-december-11-wall-street-rebounds-after-the-years-broadest-selloff-gold-at-3726/\n- Why Broadcom Stock Is Jumping Again (Motley Fool, 2026-12-11): https://www.fool.com/investing/2026/12/11/why-broadcom-stock-is-jumping-again/\n- Stock Market Today: December 11, 2026 (TheStreet Pro): https://pro.thestreet.com/stock-market-today/2026-12-11\n- 필라델피아 반도체 지수 4% 상승 (ChainCatcher, 2026-12-12): https://chaincatcher.com/ko/article/2312355\n\n#반도체 #미국증시 #기술적반등 #칩브리핑 #shorts",
+ "tags": [
+  "반도체",
+  "미국증시",
+  "기술적반등",
+  "반도체주",
+  "유가",
+  "연준",
+  "나스닥",
+  "칩브리핑",
+  "shorts"
+ ],
+ "hashtags": [
+  "#반도체",
+  "#미국증시",
+  "#기술적반등",
+  "#칩브리핑",
+  "#shorts"
+ ],
+ "language": "ko",
+ "category": "News & Politics",
+ "made_for_kids": false,
+ "altered_or_synthetic_content": "AI 음성 내레이션(ElevenLabs) — Studio 공개 항목 '예'",
+ "visibility_plan": "preflight 통과·62초 이하·사실 확인 완료 시 07:00 전이면 07:00 예약, 늦으면 업로드 즉시 공개(2026-12-08 사용자 결정)",
+ "playlist": null,
+ "i18n": "metadata.i18n.json",
+ "thumbnail": null
+}
