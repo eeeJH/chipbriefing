@@ -1,0 +1,84 @@
+1
+00:00:02,000 --> 00:00:05,253
+Overnight, Bank of America cut
+its Nvidia price target
+
+2
+00:00:05,273 --> 00:00:08,380
+from $280 to $180.
+
+3
+00:00:08,400 --> 00:00:11,075
+Yet its rating is still Buy.
+
+4
+00:00:11,095 --> 00:00:12,114
+Why is that?
+
+5
+00:00:12,134 --> 00:00:15,168
+A price target is usually
+next year's expected earnings
+
+6
+00:00:15,188 --> 00:00:17,618
+multiplied by the multiple the market will pay.
+
+7
+00:00:17,638 --> 00:00:21,598
+If the earnings outlook shrinks or the multiple falls,
+the target goes down too.
+
+8
+00:00:21,618 --> 00:00:25,598
+This time, questions about management,
+competition from custom chips,
+
+9
+00:00:25,618 --> 00:00:28,499
+and cloud companies' funding
+were cited as reasons.
+
+10
+00:00:28,519 --> 00:00:31,262
+Ratings, on the other hand,
+are often set by the gap
+
+11
+00:00:31,282 --> 00:00:33,302
+between the target and the current price.
+
+12
+00:00:33,322 --> 00:00:36,575
+If the stock has already fallen a lot,
+even with a lower target,
+
+13
+00:00:36,595 --> 00:00:39,033
+there is still upside,
+so the Buy rating stays.
+
+14
+00:00:39,053 --> 00:00:42,452
+However, targets often change
+after the stock price moves,
+
+15
+00:00:42,472 --> 00:00:46,222
+so some see a cut itself as a sign
+that expectations are coming down.
+
+16
+00:00:46,242 --> 00:00:49,341
+So look at the reasons for the change,
+not just the number.
+
+17
+00:00:49,361 --> 00:00:53,416
+Micron's earnings on Thursday
+are the next data to check those reasons.
+
+18
+00:00:53,436 --> 00:00:54,832
+That was ChipBriefing.
+
