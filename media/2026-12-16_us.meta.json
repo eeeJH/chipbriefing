@@ -1,0 +1,36 @@
+{
+ "slot": "us_short",
+ "date": "2026-12-16",
+ "line": "us",
+ "format": "explainer",
+ "version": "v1",
+ "title": "물가가 내렸는데 시장은 왜 '뜨겁다'고 했을까? #shorts",
+ "description": "현지 12월 15일(화) 발표된 미국 11월 생산자물가(PPI)는 전월 대비 0.1% 내렸습니다. 그런데 시장은 '뜨거운 물가'로 받아들였습니다. 왜일까요?\n\n■ 전체 생산자물가: 전월 대비 -0.1%(에너지 값 하락 영향), 1년 전 대비 +5.7%.\n■ 근원 생산자물가(식품·에너지·유통 마진 제외): 전월 대비 +0.4%로 시장 예상(+0.2%)의 두 배.\n■ 왜 근원을 볼까(개념 설명): 기름값처럼 크게 출렁이는 항목을 빼야 물가의 기본 흐름(체온)이 보입니다. 그래서 시장은 근원 지표에 더 민감하게 반응합니다.\n■ 시장 반응: 1월 추가 금리 인상 우려가 커졌고, 엔비디아는 장중 약 2% 내려 올해 최저가까지 밀렸습니다(현지 12/15 장중 보도 기준).\n■ 반대 시각: 전체 물가는 오히려 내렸고, 한 달 수치만으로 금리 경로를 단정하기는 이르다는 시각도 있습니다.\n■ 다음 확인: 마이크론 실적 발표(미국 시각 12/17 목요일).\n※ 현지 12/15 종가 지수·반도체지수·종목 등락률은 제작 시각(12/16 06시대 KST)에 마감 기사를 확인하지 못해 쓰지 않았습니다.\n\n※ 이 영상은 투자 권유가 아닌 정보 제공 목적입니다. 투자 판단과 책임은 본인에게 있습니다.\n※ 내레이션은 AI 음성(ElevenLabs)으로 제작했습니다. 원고 작성에는 AI(Claude, 앤트로픽 개발)를 활용했습니다.\n※ 사진: Alvaro Montoro, Vlad Ionita, Brian Wangenheim, Immo Wegmann, Artur Stanulevich, Jeppe H. Jensen, Harrison Broadbent, Harli Marten / Unsplash\n\n출처\n- Why is the stock market down today? Hot wholesale inflation and Nvidia's new 2026 low drag the Dow (Nacionale, 2026-12-15): https://www.nacionale.com/en/articles/why-is-the-stock-market-down-today-december-15-dow-ppi-nvidia-new-low\n- Stock market today: Dow erases 2026 gains… as Nvidia stock falls, Fed angst grips markets (Yahoo Finance, 2026-12-15): https://finance.yahoo.com/markets/live/stock-market-today-dow-slips-sp-500-and-nasdaq-pare-gains-as-oracle-stock-rises-bitcoin-drops-154553516.html\n- Dollar Surge and Fed Hawks Put AI Stocks Back in Correction (StocksToday, 2026-12-15): https://stockstoday.com/dollar-surge-and-fed-hawks-put-ai-stocks-back-in-correction/\n- Dow falls 640 points as Nvidia stock hits a new low for the year (Quartz, 2026-12-15): https://qz.com/dow-drops-640-points-nvidia-new-low-121526\n- Dow Down 640 Points as Nvidia Slips (Briefs, 2026-12-15): https://www.briefs.co/news/dow-drops-640-points-as-nvidia-slip-weighs-on-blue-chips/\n- US Market Trends (December 15) — Monday 12/14 results (TechFlow, 2026-12-15): https://www.techflowpost.com/en-US/article/36181/us-stocks-dec-15-indexes-fall-over-1pct-nvidia-18-month-low-oracle-beats\n- US Stocks Today: 14 Dec 2026 (rates.my, 2026-12-15): https://rates.my/insights/us-stocks-today-15-december-2026\n\n#반도체 #생산자물가 #미국증시 #칩브리핑 #shorts",
+ "tags": [
+  "반도체",
+  "생산자물가",
+  "PPI",
+  "근원물가",
+  "금리",
+  "미국증시",
+  "엔비디아",
+  "마이크론",
+  "칩브리핑",
+  "shorts"
+ ],
+ "hashtags": [
+  "#반도체",
+  "#생산자물가",
+  "#미국증시",
+  "#칩브리핑",
+  "#shorts"
+ ],
+ "language": "ko",
+ "category": "News & Politics",
+ "made_for_kids": false,
+ "altered_or_synthetic_content": "AI 음성 내레이션(ElevenLabs) — Studio 공개 항목 '예'",
+ "visibility_plan": "preflight 통과·62초 이하·사실 확인 완료 시 07:00 전이면 07:00 예약, 늦으면 업로드 즉시 공개(2026-12-08 사용자 결정)",
+ "playlist": null,
+ "i18n": "metadata.i18n.json",
+ "thumbnail": null
+}

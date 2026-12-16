@@ -1,0 +1,95 @@
+1
+00:00:02,000 --> 00:00:04,703
+Overnight, US producer prices came out.
+
+2
+00:00:04,723 --> 00:00:06,376
+Overall prices fell,
+
+3
+00:00:06,396 --> 00:00:08,545
+yet the market called it 'hot'.
+
+4
+00:00:08,565 --> 00:00:09,550
+Why is that?
+
+5
+00:00:09,570 --> 00:00:11,877
+November producer prices,
+from a month earlier,
+
+6
+00:00:11,897 --> 00:00:14,030
+fell 0.1%.
+
+7
+00:00:14,050 --> 00:00:16,340
+Cheaper energy was a big factor.
+
+8
+00:00:16,360 --> 00:00:19,176
+But excluding food, energy
+and trade margins,
+
+9
+00:00:19,196 --> 00:00:22,394
+core prices rose 0.4%.
+
+10
+00:00:22,414 --> 00:00:24,251
+Twice what the market expected.
+
+11
+00:00:24,271 --> 00:00:26,760
+Only by removing volatile items
+like fuel prices
+
+12
+00:00:26,780 --> 00:00:28,759
+can you see inflation's base temperature.
+
+13
+00:00:28,779 --> 00:00:31,679
+That's why markets react
+more to the core figure.
+
+14
+00:00:31,699 --> 00:00:34,806
+This figure raised worries
+about another rate hike in January,
+
+15
+00:00:34,826 --> 00:00:38,124
+and Nvidia slid to its lowest
+price of the year intraday.
+
+16
+00:00:38,144 --> 00:00:40,161
+However, overall prices did fall,
+
+17
+00:00:40,181 --> 00:00:42,633
+and some say one month's data
+is too early
+
+18
+00:00:42,653 --> 00:00:44,356
+to decide the path of rates.
+
+19
+00:00:44,376 --> 00:00:46,302
+After inflation come earnings.
+
+20
+00:00:46,322 --> 00:00:48,702
+Micron's earnings on Thursday
+
+21
+00:00:48,722 --> 00:00:50,524
+are the next data to check the chip trend.
+
+22
+00:00:50,544 --> 00:00:52,011
+That was ChipBriefing.
+
