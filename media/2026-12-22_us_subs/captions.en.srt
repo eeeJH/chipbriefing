@@ -1,0 +1,95 @@
+1
+00:00:00,000 --> 00:00:02,982
+An export-control bill that would make
+AI chips' locations verifiable
+
+2
+00:00:03,002 --> 00:00:05,283
+has passed the U.S. Senate.
+
+3
+00:00:05,303 --> 00:00:08,037
+Why check where a chip is?
+
+4
+00:00:08,057 --> 00:00:10,484
+Export controls normally
+work on paper.
+
+5
+00:00:10,504 --> 00:00:12,125
+You declare who will use it and where,
+
+6
+00:00:12,145 --> 00:00:14,129
+and get a license.
+
+7
+00:00:14,149 --> 00:00:16,275
+The problem is after the sale.
+
+8
+00:00:16,295 --> 00:00:18,465
+If chips flow to China
+through another country,
+
+9
+00:00:18,485 --> 00:00:20,609
+paperwork can hardly show it.
+
+10
+00:00:20,629 --> 00:00:23,832
+So the bill requires advanced AI chips
+shipped abroad
+
+11
+00:00:23,852 --> 00:00:27,340
+to carry location verification
+or inventory monitoring.
+
+12
+00:00:27,360 --> 00:00:30,125
+One proposed method
+uses response time.
+
+13
+00:00:30,145 --> 00:00:31,691
+If the chip answers fast enough,
+
+14
+00:00:31,711 --> 00:00:34,754
+it is judged to be near
+its declared location.
+
+15
+00:00:34,774 --> 00:00:36,777
+Nvidia has also said overseas
+cloud customers
+
+16
+00:00:36,797 --> 00:00:40,243
+will have to use
+location-verification software.
+
+17
+00:00:40,263 --> 00:00:41,998
+There are opposing views.
+
+18
+00:00:42,018 --> 00:00:46,342
+Nvidia and the industry have called
+chip tracking an unproven technology,
+
+19
+00:00:46,362 --> 00:00:49,533
+and China criticized it
+as an abuse of export controls.
+
+20
+00:00:49,553 --> 00:00:51,991
+The bill now moves to the House.
+
+21
+00:00:52,011 --> 00:00:53,511
+This was Chip Briefing.
+
