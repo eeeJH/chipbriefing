@@ -1,0 +1,41 @@
+{
+ "slot": "us_short",
+ "date": "2026-12-22",
+ "line": "us",
+ "format": "explainer",
+ "title_type": "statement",
+ "intro": false,
+ "version": "v1",
+ "title": "AI 칩 위치 추적 법안, 미 상원 문턱 넘었다 #shorts",
+ "description": "미국 상원이 현지 12월 20일(일), AI 칩의 위치를 확인하게 하는 내용을 담은 수출 통제 법안을 통과시켰습니다(로이터 보도). 왜 칩의 위치까지 확인하려는 걸까요? 개념으로 정리했습니다.\n\n■ 기존 수출 통제: 누가 어디에 쓸지 신고하고 정부 허가를 받는 '서류' 방식입니다.\n■ 문제: 팔린 뒤 다른 나라를 거쳐 중국 등으로 흘러가면 서류로는 알기 어렵습니다.\n■ 법안이 요구하는 것: 칩 보안법(Chip Security Act)은 해외로 가는 고성능 AI 칩에 위치 추적 또는 재고 감시 장치를 두도록 요구합니다(Bloomberg). AI Overwatch Act·MATCH Act와 함께 국방수권법(NDAA) 패키지에 담겨 논의돼 왔습니다.\n■ 원리(제안된 방식 하나): 확인 서버가 보낸 신호에 칩이 충분히 빨리 답하면, 신고한 장소 근처에 있다고 보는 응답 속도 방식이 거론됩니다(Crypto Briefing, 단일 출처 — 구체 방식은 확정 전).\n■ 엔비디아: 해외 신생 클라우드(네오클라우드) 고객에게 프로세서 위치를 확인할 수 있는 소프트웨어(Fleet Intelligence) 사용을 의무화하겠다고 밝혔습니다.\n■ 반대 시각: 엔비디아와 업계 단체는 칩 추적이 검증되지 않았고 기술적으로 어려울 수 있다고 주장해 왔습니다. 중국 외교부는 미국이 수출 통제를 남용한다고 비판했습니다.\n■ 다음 확인 지점: 하원 표결 시점과 최종 법안 문구.\n※ 미국 정규장 12월 21일(월, 현지)은 지수가 소폭 오른 평이한 날이라 시황 대신 개념 설명으로 다뤘습니다.\n\n※ 내레이션은 AI 음성(ElevenLabs)으로 만들었습니다.\n\n사진: GeoJango Maps, Cytonn Photography, Rinson Chory, Vasilis Chatzopoulos, 515 Freedom, Tyler, Bernard Hermant, Pretty Pink / Unsplash\n\n출처\n- Stock market today: Dow, S&P 500, Nasdaq … Monday, December 21 (Yahoo Finance 라이브, 로이터 인용, 2026-12-21): https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html\n- US Stocks Extend Three-Day Rally Into Holiday Week as Tech Shares Rebound (time.news, 로이터 인용, 2026-12-21): https://time.news/stocks-extend-three-day-rally-holiday-week-tech-shares-rebound/\n- US Congress moves closer to adopting tougher China AI chip curbs (Bloomberg, Longbridge 게재, 2026-12-04): https://longbridge.com/news/307700916\n- Congress Moves Closer to Adopting Tougher China AI Chip Curbs (Bloomberg Law, 2026-12-04): https://news.bloombergtax.com/tech-and-telecom-law/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs\n- Nvidia softens opposition to AI chip location tracking bill (Crypto Briefing, 2026-12-14): https://cryptobriefing.com/nvidia-softens-ai-chip-tracking-bill/\n- Congress wants geotracking tech in high-end GPUs (TechRadar, 2025-05-16, 법안 원문 인용): https://www.techradar.com/pro/congress-wants-geotracking-tech-in-high-end-gpus-to-keep-them-out-of-chinas-clutches\n\n#반도체 #엔비디아 #수출통제 #AI칩 #미국증시 #칩브리핑 #shorts\n\n※ 이 영상은 투자 권유가 아닌 정보 제공 목적입니다. 투자 판단과 책임은 본인에게 있습니다.",
+ "tags": [
+  "반도체",
+  "엔비디아",
+  "수출 통제",
+  "AI 칩",
+  "칩 보안법",
+  "Chip Security Act",
+  "미국 상원",
+  "미국 증시",
+  "칩브리핑",
+  "shorts"
+ ],
+ "hashtags": [
+  "#반도체",
+  "#엔비디아",
+  "#수출통제",
+  "#AI칩",
+  "#미국증시",
+  "#칩브리핑",
+  "#shorts"
+ ],
+ "language": "ko",
+ "category": "News & Politics",
+ "made_for_kids": false,
+ "altered_or_synthetic_content": "AI 음성 내레이션(ElevenLabs) — Studio 공개 항목 '예'",
+ "auto_dubbing": "사용 안 함(2026-12-21 결정) — 업로드 시 켜져 있으면 끄고 기록",
+ "visibility_plan": "preflight 통과·62초 이하·사실 확인 완료 시 06:58 전이면 07:00 예약, 늦으면 업로드 즉시 공개(2026-12-08 사용자 결정)",
+ "playlist": null,
+ "i18n": "metadata.i18n.json",
+ "thumbnail": null
+}
