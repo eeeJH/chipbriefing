@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:03,544
+Nvidia's credit rating
+went from AA to AA-
+
+2
+00:00:03,564 --> 00:00:05,317
+a one-notch cut.
+
+3
+00:00:05,337 --> 00:00:08,653
+It was a day when U.S. chip stocks
+fell sharply across the board.
+
+4
+00:00:08,673 --> 00:00:10,298
+What came together?
+
+5
+00:00:10,318 --> 00:00:13,317
+First, rating agency S&P Global
+
+6
+00:00:13,337 --> 00:00:16,335
+cited possible export-control violations,
+ongoing investigations,
+
+7
+00:00:16,355 --> 00:00:18,900
+and internal-control issues.
+
+8
+00:00:18,920 --> 00:00:21,041
+The outlook is negative, too.
+
+9
+00:00:21,061 --> 00:00:24,023
+Second, a bill tightening
+export controls on China
+
+10
+00:00:24,043 --> 00:00:27,597
+has passed both chambers of Congress
+and awaits only the President's signature.
+
+11
+00:00:27,617 --> 00:00:30,470
+A credit rating assesses
+the ability to repay debt,
+
+12
+00:00:30,490 --> 00:00:32,579
+so it doesn't mean
+profits have fallen.
+
+13
+00:00:32,599 --> 00:00:35,270
+But the market appears to have taken it
+as a sign
+
+14
+00:00:35,290 --> 00:00:37,145
+that regulatory risk has grown.
+
+15
+00:00:37,165 --> 00:00:38,745
+There are opposing views.
+
+16
+00:00:38,765 --> 00:00:43,400
+S&P said Nvidia's business and
+financial fundamentals remain strong,
+
+17
+00:00:43,420 --> 00:00:46,120
+and no violation has been
+confirmed by the investigations.
+
+18
+00:00:46,140 --> 00:00:49,885
+Next to watch: the President's signature
+and the investigation results.
+
+19
+00:00:49,905 --> 00:00:51,369
+This was Chip Briefing.
+
