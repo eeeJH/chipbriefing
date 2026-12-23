@@ -1,0 +1,40 @@
+{
+ "slot": "us_short",
+ "date": "2026-12-24",
+ "line": "us",
+ "format": "explainer",
+ "title_type": "number",
+ "intro": false,
+ "version": "v1",
+ "title": "331대 0 통과한 칩 법안, 대통령 앞 세 갈래 길 #shorts",
+ "description": "반도체 수출 통제 법안이 미 하원에서 331대 0, 상원에서 만장일치로 통과했습니다. 이제 공은 대통령에게 넘어갔습니다. 법안이 법이 되기까지 대통령 앞에 놓인 세 갈래 길을 정리했습니다.\n\n■ 사실: 하원 331대 0(현지 12/21), 상원 만장일치(현지 12/20). 법안에는 기업의 칩 위치 추적 의무, 첨단 칩 수출에 대한 의회의 감독 권한, 동맹국에 반도체 장비 수출 제한을 요구하는 내용이 담겼습니다. 트럼프 대통령은 아직 서명 여부를 밝히지 않았습니다(현지 12/23 기준).\n■ 길 ① 서명: 서명하면 법률이 됩니다.\n■ 길 ② 거부권: 상원과 하원이 각각 출석·투표 의원 3분의 2 찬성으로 다시 통과시키면 법률이 됩니다. 이번 표결 수는 이 기준을 크게 넘습니다.\n■ 길 ③ 무대응: 법안을 받은 뒤 10일(일요일 제외) 안에 아무것도 하지 않으면 서명 없이도 법률이 됩니다(의회 회기 중일 때). 근거: 미국 헌법 제1조 제7항.\n■ 반대 시각(분석): 재표결에서 찬성표가 그대로 유지된다는 보장은 없고, 의회가 회기를 마쳐 법안을 돌려보낼 수 없으면 서명하지 않는 것만으로 폐기되는 '포켓 거부권'이 가능합니다.\n■ 참고: 현지 12/23 장중(15:03 ET) 엔비디아 +3.57%, 반도체 ETF(SMH) +0.94%(StockTitan 단일 출처, 종가 아님). 트럼프 대통령은 WSJ 문자 답변에서 이 법안이 \"대규모 무역전쟁을 부를 수 있다\"고 했다고 StockTitan이 전했습니다(단일 출처).\n■ 다음 확인 지점: 대통령의 서명·거부권·무대응 선택.\n\n※ 내레이션은 AI 음성(ElevenLabs)으로 만들었습니다.\n\n사진: Adam, Aaron Burden, Sasun Bughdaryan, Albert Stoynov, Claire P, Alexandar Todov / Unsplash\n\n출처\n- US House approves chips export-control legislation, sends it to Trump (Reuters via GV Wire, 2026-12-21): https://gvwire.com/2026/12/21/house-approves-chips-export-control-legislation-sends-it-to-trump/\n- Congress Unanimously Passes AI Chip Restrictions Amid Nvidia Scandal (TheWrap, 2026-12-21): https://www.thewrap.com/industry-news/tech/g-congress-ai-chip-restrictions-nvidia-scandal-trump/\n- US House passes bill 331-0 to tighten AI export controls (AP via Times of Israel, 2026-12-22): https://www.timesofisrael.com/liveblog_entry/us-house-passes-bill-331-0-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/\n- House Passes AI Chip Export Package 331-0 (AI Weekly, 2026-12-21): https://aiweekly.co/alerts/house-passes-ai-chip-export-package-331-0-sends-overwatch-match-and-chip\n- Stock Market Today Live, December 23, 2026 (StockTitan, 2026-12-23): https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026\n- U.S. Constitution, Article I, Section 7 (Constitution Annotated, congress.gov): https://constitution.congress.gov/browse/article-1/section-7/\n\n#반도체 #수출통제 #엔비디아 #미국증시 #거부권 #칩브리핑 #shorts\n\n※ 이 영상은 투자 권유가 아닌 정보 제공 목적입니다. 투자 판단과 책임은 본인에게 있습니다.",
+ "tags": [
+  "반도체",
+  "수출 통제",
+  "엔비디아",
+  "거부권",
+  "미국 의회",
+  "미국 증시",
+  "트럼프",
+  "칩브리핑",
+  "shorts"
+ ],
+ "hashtags": [
+  "#반도체",
+  "#수출통제",
+  "#엔비디아",
+  "#미국증시",
+  "#거부권",
+  "#칩브리핑",
+  "#shorts"
+ ],
+ "language": "ko",
+ "category": "News & Politics",
+ "made_for_kids": false,
+ "altered_or_synthetic_content": "AI 음성 내레이션(ElevenLabs) — Studio 공개 항목 '예'",
+ "auto_dubbing": "사용 안 함(2026-12-21 결정) — 업로드 시 켜져 있으면 끄고 기록",
+ "visibility_plan": "preflight 통과·62초 이하·사실 확인 완료 시 06:58 전이면 07:00 예약, 늦으면 업로드 즉시 공개(2026-12-08 사용자 결정)",
+ "playlist": null,
+ "i18n": "metadata.i18n.json",
+ "thumbnail": null
+}
