@@ -1,0 +1,101 @@
+1
+00:00:00,000 --> 00:00:02,380
+On the day President Trump
+said he would sign
+
+2
+00:00:02,400 --> 00:00:04,053
+the chip export-control bill,
+
+3
+00:00:04,073 --> 00:00:07,845
+the Philadelphia Semiconductor Index
+fell 0.9%.
+
+4
+00:00:07,865 --> 00:00:10,027
+The bill also requires allies' equipment exports
+
+5
+00:00:10,047 --> 00:00:12,282
+to match U.S. standards,
+
+6
+00:00:12,302 --> 00:00:14,837
+targeting not just sales
+but servicing too.
+
+7
+00:00:14,857 --> 00:00:17,019
+A lithography tool isn't done once it's sold;
+
+8
+00:00:17,039 --> 00:00:19,419
+the maker has to keep providing
+repairs and software updates
+
+9
+00:00:19,439 --> 00:00:21,213
+for it to keep running.
+
+10
+00:00:21,233 --> 00:00:22,668
+So if servicing is blocked,
+
+11
+00:00:22,688 --> 00:00:24,486
+even tools already installed in China
+
+12
+00:00:24,506 --> 00:00:26,706
+could be affected,
+the reasoning goes.
+
+13
+00:00:26,726 --> 00:00:28,306
+ASML expects about 20% of
+
+14
+00:00:28,326 --> 00:00:31,506
+this year's revenue
+to come from China,
+
+15
+00:00:31,526 --> 00:00:34,473
+and its shares fell 1.5% that day.
+
+16
+00:00:34,493 --> 00:00:37,662
+The Dutch government pushed back,
+calling it unnecessary.
+
+17
+00:00:37,682 --> 00:00:39,205
+There is another view.
+
+18
+00:00:39,225 --> 00:00:41,678
+ASML said the congressional vote alone
+
+19
+00:00:41,698 --> 00:00:43,714
+changes nothing immediately,
+
+20
+00:00:43,734 --> 00:00:46,339
+and it kept its plan
+to expand capacity.
+
+21
+00:00:46,359 --> 00:00:47,430
+What to watch next:
+
+22
+00:00:47,450 --> 00:00:49,921
+when it is signed
+and the detailed rules.
+
+23
+00:00:49,941 --> 00:00:51,343
+This was Chip Briefing.
+
